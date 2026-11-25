@@ -1,0 +1,41 @@
+﻿strategy,prompt,continuation,generated_text,new_tokens,elapsed_sec,parameters
+Greedy,A robot is working in a factory. It uses a camera to detect objects. The camera, is used to detect objects. The camera is used to detect objects. The camera is used to detect objects. The camera is used to detect objects. The camera is used to detect objects. The camera,A robot is working in a factory. It uses a camera to detect objects. The camera is used to detect objects. The camera is used to detect objects. The camera is used to detect objects. The camera is used to detect objects. The camera is used to detect objects. The camera,40,0.2564,"{""do_sample"": false}"
+Temperature_0.7,A robot is working in a factory. It uses a camera to detect objects. The camera, can also be used to receive a call from a person who is working at the factory. The robot will pick up a call from the customer. The robot will then pick up a call from the customer,A robot is working in a factory. It uses a camera to detect objects. The camera can also be used to receive a call from a person who is working at the factory. The robot will pick up a call from the customer. The robot will then pick up a call from the customer,40,0.1875,"{""do_sample"": true, ""temperature"": 0.7, ""top_k"": 0, ""top_p"": 1.0}"
+Temperature_1.0,A robot is working in a factory. It uses a camera to detect objects. The camera," keeps the camera moving in focus, but does not have the capabilities to detect it.
+
+
+
+
+What Continent (Austria, Belgium, Estonia, Finland, France, Germany, Germany,","A robot is working in a factory. It uses a camera to detect objects. The camera keeps the camera moving in focus, but does not have the capabilities to detect it.
+
+
+
+
+What Continent (Austria, Belgium, Estonia, Finland, France, Germany, Germany,",40,0.1452,"{""do_sample"": true, ""temperature"": 1.0, ""top_k"": 0, ""top_p"": 1.0}"
+Temperature_1.3,A robot is working in a factory. It uses a camera to detect objects. The camera," keeps the vehicles moving in focus, cuts firetellers close in, and locates objects within seconds without compromising accuracy on all AII WiFi networks.
+
+
+
+
+
+
+Future Everything Nov","A robot is working in a factory. It uses a camera to detect objects. The camera keeps the vehicles moving in focus, cuts firetellers close in, and locates objects within seconds without compromising accuracy on all AII WiFi networks.
+
+
+
+
+
+
+Future Everything Nov",40,0.1483,"{""do_sample"": true, ""temperature"": 1.3, ""top_k"": 0, ""top_p"": 1.0}"
+TopK_50,A robot is working in a factory. It uses a camera to detect objects. The camera, can take several seconds to focus the camera and then it can show an image of a toy at different time. The robot will be able to tell which one is what is most interesting and how many times,A robot is working in a factory. It uses a camera to detect objects. The camera can take several seconds to focus the camera and then it can show an image of a toy at different time. The robot will be able to tell which one is what is most interesting and how many times,40,0.1643,"{""do_sample"": true, ""temperature"": 1.0, ""top_k"": 50, ""top_p"": 1.0}"
+TopP_0.9,A robot is working in a factory. It uses a camera to detect objects. The camera," keeps the camera moving in focus, but does not have the capabilities to detect it.
+
+
+
+
+What's unclear at the time is whether the robot could be driven in a taxi or a","A robot is working in a factory. It uses a camera to detect objects. The camera keeps the camera moving in focus, but does not have the capabilities to detect it.
+
+
+
+
+What's unclear at the time is whether the robot could be driven in a taxi or a",40,0.1792,"{""do_sample"": true, ""temperature"": 1.0, ""top_k"": 0, ""top_p"": 0.9}"
